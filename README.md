@@ -29,7 +29,7 @@ I'm a software engineer with a backend-first mindset. I design **APIs, domain mo
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 #### [Hakim Platform · Architecture Showcase](https://github.com/AbdullahHakima/Hakim-Architecture)
 
