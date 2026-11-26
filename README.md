@@ -76,6 +76,19 @@ A country-based IP blocking service using thread-safe in-memory repositories, ex
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [BidiLint](https://github.com/AbdullahHakima/bidilint)
+
+A .NET CLI built from shipping Arabic-first interfaces that catches dropped placeholders, mixed numeral systems, and bidirectional text bugs in localization files before they reach users.
+
+`.NET` · `CLI` · `Localization` · `RTL`
+
+[Explore the tool →](https://github.com/AbdullahHakima/bidilint)
+
+</td>
+</tr>
 </table>
 
 ### `> toolkit --overview`
