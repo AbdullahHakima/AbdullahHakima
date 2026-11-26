@@ -4,7 +4,7 @@
 
 <br />
 
-**Software Engineer · .NET Backend Developer · MSc Candidate @ Politecnico di Milano**
+**Software Engineer · .NET Backend Developer**
 
 *Turning complex business requirements into dependable, maintainable software.*
 
