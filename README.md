@@ -40,17 +40,6 @@ A personal platform with an automated job-application workflow, background proce
 [Explore architecture →](https://github.com/AbdullahHakima/Hakim-Architecture)
 
 </td>
-<td width="50%" valign="top">
-
-#### [SewTec CRM](https://github.com/AbdullahHakima/SewTec_CRM)
-
-A full-stack customer relationship management application featuring branch-scoped access, customer workflows, and a Next.js interface.
-
-`ASP.NET Core` · `Next.js` · `JWT` · `Docker`
-
-[View repository →](https://github.com/AbdullahHakima/SewTec_CRM)
-
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
