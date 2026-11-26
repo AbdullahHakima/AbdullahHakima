@@ -88,6 +88,17 @@ A .NET CLI built from shipping Arabic-first interfaces that catches dropped plac
 [Explore the tool →](https://github.com/AbdullahHakima/bidilint)
 
 </td>
+<td width="50%" valign="top">
+
+#### [CqrsLens](https://github.com/AbdullahHakima/cqrslens)
+
+A .NET CLI that scans a solution without building it and generates Mermaid diagrams of project dependencies, CQRS handlers and validators, and EF Core relationships.
+
+`.NET` · `CQRS` · `Static Analysis` · `Mermaid`
+
+[Explore the sample report →](https://github.com/AbdullahHakima/cqrslens/blob/HEAD/docs/sample-output/ARCHITECTURE.md)
+
+</td>
 </tr>
 </table>
 
